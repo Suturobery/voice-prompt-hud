@@ -1,8 +1,8 @@
 # Voice Prompt HUD
 
-A lightweight, **iOS Liquid Glass** floating desktop voice-to-prompt HUD built with **Tauri v2**, **Rust**, and **TypeScript** — designed for **Game Developers, Web Developers, and Software Engineers** who speak **Tagalog, Taglish, English, Bisaya/Cebuano, or mixed technical speech**.
+A lightweight, **iOS Liquid Glass** floating desktop voice-to-prompt HUD built with **Tauri v2**, **Rust**, and **TypeScript** — designed for **Game Developers, Web Developers, and Software Engineers**.
 
-Speak naturally, let the AI recover phonetic typos and structure your intent into a crisp, agent-ready English prompt, and **1-click Send & Auto-Paste** straight into VS Code, Godot, T3 Code, Claude Code, Codex, or any active window.
+Speak naturally in any language, let the AI refine your intent into a crisp, agent-ready prompt, and **1-click Send & Auto-Paste** straight into VS Code, Godot, T3 Code, Claude Code, Codex, or any active window.
 
 ---
 
@@ -18,7 +18,7 @@ Speak naturally, let the AI recover phonetic typos and structure your intent int
   - **Processing** (Spinning Amber icon) → Transcribes and refines your prompt.
   - **Ready** (Luminous Blue Send icon) → **Click the orb once** to copy & auto-paste directly into your active window.
 - **Multilingual & All-Around Developer Skill Detection**
-  - Understands **Tagalog, Taglish, English, Bisaya/Cebuano**, and recovers phonetic ASR mishearings from context.
+  - Understands natural multilingual speech and automatically recovers phonetic transcription errors from context.
   - Auto-detects whether you're talking about **Game Dev** (Godot 4, GDScript, Unity, shaders, TileMap, pixel art), **Web Dev** (TypeScript, React, Next.js, Tailwind, APIs), **Software/Backend** (Rust, Tauri, Python, Node.js, SQL, Git), or **UI/UX Design**.
 - **Multi-Key Auto-Rotation & Automatic Provider Fallback**
   - Supports **Groq** (`whisper-large-v3` + `openai/gpt-oss-120b`) and **Google Gemini** (`gemini-2.5-flash` direct audio).
